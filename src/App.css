@@ -1,0 +1,84 @@
+
+
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+body{
+  font-family: 'Inter', sans-serif;
+}
+
+/* body{
+    font-family: Arial, Helvetica, sans-serif;
+} */
+/* button{
+    all: unset;
+    padding: 6px 16px;
+    background:var(--red);
+    height: 32px;
+    color: white;
+    font-weight:500;
+} */
+ .container{
+    margin: 0 auto;
+    max-width: 1280px;
+ }
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 72px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+img{
+    height: 50px;
+    padding-top: 20px;
+
+}
+button{
+    background-color: red;
+    border: none;
+    color: white;
+    height: 32px;
+     font-weight:500;
+     padding: 6px 16px;
+} 
+.hero{
+  display: flex;
+  align-items: center;
+  height: calc(100vh - 72px);
+}
+.hero-contain{
+ flex-direction: column;
+ gap: 36px;
+}
+ .hero h1{
+    font-weight: 800;
+    line-height: 102px;
+    font-size: 80px;
+ }
+ .hero p{
+    font-weight: 400;
+    color: gray;
+    max-width:400px ;
+ }
+ .hero-btn{
+display: flex;
+gap: 40px;
+ }
+ .secondry-btn{
+    background:transparent;
+    color: rgba(5, 5, 5, 0.83);
+    border:1px solid gray;
+ }
+ .shoping{
+    font-size: 14px;
+    margin-bottom: 8px;
+ }
+ .brand.icons{
+    display: flex;
+    margin-bottom: 20px;
+ }
